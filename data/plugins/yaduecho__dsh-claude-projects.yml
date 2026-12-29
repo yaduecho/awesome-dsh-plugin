@@ -1,0 +1,7 @@
+url: https://github.com/yaduecho/dsh-claude-projects
+name: yaduecho/dsh-claude-projects
+category: workflow
+description:
+  en: 'Run a whole project from one DSH conversation: the coordinator splits work into parallel local-subagent threads that report progress and questions back, so you can see at a glance what needs you (Waiting on you / Ready for review / Working / Idle / Resolved), open, review, accept, rename or steer any thread in place, and rely on shared project rules and memory to keep every thread informed. Not on npm yet: install with `dsh plugin --profile web add github:yaduecho/dsh-claude-projects`.'
+  zh: '在一个 DSH 对话里推进整个项目：协调者把需求拆成多个并行本地子代理线程，各线程回报进度与问题，你一眼就能看到哪些事需要你（等你处理 / 待你验收 / 运行中 / 待命 / 已解决），并可在面板内直接打开、评审、验收、重命名或继续指挥任意线程；项目规则与共享记忆让每个线程都带上已有结论。尚未发布到 npm：用 `dsh plugin --profile web add github:yaduecho/dsh-claude-projects` 安装。'
+icon: https://raw.githubusercontent.com/yaduecho/dsh-claude-projects/main/assets/icon-180.png

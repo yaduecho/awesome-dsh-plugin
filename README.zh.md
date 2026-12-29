@@ -14593,6 +14593,7 @@ dsh plugin --profile web add dshmarket
 - [xytlx/LXDSHPlugins#lx-team-relay-ledger](https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-team-relay-ledger) — 按收件目标匹配本会话的团队消息和送达记录，区分已送达、有队列无回执及孤立回执。
 - [xytlx/LXDSHPlugins#lx-todo-reprise](https://github.com/xytlx/LXDSHPlugins/tree/main/packages/lx-todo-reprise) — 比较最近两次待办快照，标出消失、重新打开、仍在进行和同文重复的任务。
 - [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) — 面向 DeepSeek Harness 的项目文档中心与协作纪律门禁，并用带版本留痕的统一信息库管理共享资源。
+- [yaduecho/dsh-claude-projects](https://github.com/yaduecho/dsh-claude-projects) — 在一个 DSH 对话里推进整个项目：协调者把需求拆成多个并行本地子代理线程，各线程回报进度与问题，你一眼就能看到哪些事需要你（等你处理 / 待你验收 / 运行中 / 待命 / 已解决），并可在面板内直接打开、评审、验收、重命名或继续指挥任意线程；项目规则与共享记忆让每个线程都带上已有结论。尚未发布到 npm：用 `dsh plugin --profile web add github:yaduecho/dsh-claude-projects` 安装。
 - [yakoylp/dsh-md-convert](https://github.com/yakoylp/dsh-md-convert) — 将 Office 文档与 PDF（含扫描件）转换为保留结构的 Markdown，采用 CPU 优先的路由 OCR 流水线（RapidOCR/SLANet/FormulaNet）。
 - [yakumioto/dsh-workspace-superagent](https://github.com/yakumioto/dsh-workspace-superagent) — 让 AI 成为项目的常驻开发助手。通过微信、钉钉或 GitHub、GitLab、Gitea 提交需求，AI 自动并行处理任务、修改代码、运行测试并创建 PR，持续跟进评审意见和 CI 结果，直到交付。
 - [yangbolive/dsh-bili-hot-digest](https://github.com/yangbolive/dsh-bili-hot-digest) — 每日整理 B 站热门视频：调用官方热门 API，按 AI/科技/游戏/知识/财经/生活或自定义关键词筛选，为每条视频生成中文总结报告。可安装的 DeepSeek Harness 技能插件。
